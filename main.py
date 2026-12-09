@@ -3,6 +3,8 @@
 
 The entry is a single sentence: the most human thing a robot could never
 honestly claim is stubbing a toe at 3 a.m. and apologizing to the furniture.
+The program writes exactly that sentence and nothing else, so the output is
+byte-identical on every run.
 """
 
 import argparse
